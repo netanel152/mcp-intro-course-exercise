@@ -1,6 +1,24 @@
-# MCP Chat
+# MCP Chat (course exercise)
 
-MCP Chat is a command-line interface application that enables interactive chat capabilities with AI models through the Anthropic API. The application supports document retrieval, command-based prompts, and extensible tool integrations via the MCP (Model Context Protocol) architecture.
+This is my completed exercise project from Anthropic's "Introduction to Model Context Protocol" course on Claude Academy. The starter code (CLI chat app, `core/`, `main.py`) comes from the course. My part was implementing the MCP server and client pieces.
+
+It is a learning repo, not a product. Completion badge: https://academy.claude.com/verify/1d8565d433bd823416063a1375757a19
+
+## What I implemented
+
+In `mcp_server.py` (Python MCP SDK, FastMCP, stdio transport):
+
+- Tools: `read_doc_contents` and `edit_document` over an in-memory document store
+- Resources: `docs://documents` (list, JSON) and `docs://documents/{doc_id}` (templated, plain text)
+- Prompt: `format`, which asks the model to rewrite a document in Markdown using the edit tool
+
+In `mcp_client.py`:
+
+- Session setup over stdio, `list_tools` and `call_tool`
+- `list_prompts` and `get_prompt`
+- `read_resource` with JSON parsing based on MIME type
+
+The CLI then uses these: `@doc` mentions pull a resource into the query, and `/format` runs the server prompt.
 
 ## Prerequisites
 
@@ -98,13 +116,6 @@ Commands will auto-complete when you press Tab.
 ### Adding New Documents
 
 Edit the `mcp_server.py` file to add new documents to the `docs` dictionary.
-
-### Implementing MCP Features
-
-To fully implement the MCP features:
-
-1. Complete the TODOs in `mcp_server.py`
-2. Implement the missing functionality in `mcp_client.py`
 
 ### Linting and Typing Check
 

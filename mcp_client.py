@@ -4,7 +4,6 @@ import json
 from pydantic import AnyUrl
 from typing import Optional, Any
 from contextlib import AsyncExitStack
-from xmlrpc import client
 from mcp import ClientSession, StdioServerParameters, types
 from mcp.client.stdio import stdio_client
 
@@ -90,9 +89,8 @@ async def main():
         command="uv",
         args=["run", "mcp_server.py"],
     ) as _client:
-        result = await client.list_tools()
+        result = await _client.list_tools()
         print(result)
-        
 
 
 if __name__ == "__main__":

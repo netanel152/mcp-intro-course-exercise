@@ -1,7 +1,7 @@
 [project]
 name = "app"
 version = "0.1.0"
-description = "Add your description here"
+description = "Course exercise: MCP server and client for a CLI chat app (Introduction to Model Context Protocol, Claude Academy)"
 readme = "README.md"
 requires-python = ">=3.10,<3.14"
 dependencies = [
