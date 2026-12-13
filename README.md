@@ -2,7 +2,7 @@
 
 This is my completed exercise project from Anthropic's "Introduction to Model Context Protocol" course on Claude Academy. The starter code (CLI chat app, `core/`, `main.py`) comes from the course. My part was implementing the MCP server and client pieces.
 
-It is a learning repo, not a product. Completion badge: https://academy.claude.com/verify/1d8565d433bd823416063a1375757a19
+It is a learning repo, not a product. The follow-on project, where I apply "MCP: Advanced Topics" to a real integration domain, is [integration-hub-mcp](https://github.com/netanel152/integration-hub-mcp): a C#/.NET MCP server for Dynamics 365 Business Central. Completion badge: https://academy.claude.com/verify/1d8565d433bd823416063a1375757a19
 
 ## What I implemented
 
